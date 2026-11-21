@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeBoard</title>
+<meta name="description" content="HomeBoard is a personal photo-frame dashboard for a Raspberry Pi.">
+<style>
+  :root { --fg: #1b2230; --muted: #5b6474; --line: #e3e7ee; --accent: #2563eb; --bg: #fafbfc; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8ecf2; --muted: #a3acba; --line: #2a313d; --accent: #7aa7ff; --bg: #12161d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1rem 3rem; }
+  h1 { font-size: 2.2rem; margin: 0 0 .25rem; letter-spacing: -.02em; }
+  .lede { color: var(--muted); font-size: 1.15rem; margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>HomeBoard</h1>
+  <p class="lede">A personal photo-frame dashboard for a Raspberry Pi.</p>
+
+  <p>HomeBoard turns a screen on the wall into a family dashboard: a slideshow of photos with the
+  time, the weather, a four-week calendar and a task list on top.</p>
+
+  <h2>How it uses Google</h2>
+  <p>HomeBoard is a private, single-household app. Its owner signs in once with their own Google
+  account and grants <strong>read-only</strong> access to Google Drive. HomeBoard then copies the
+  photos from one Drive folder the owner chooses onto their own device to show in the slideshow.
+  It never modifies, deletes or shares anything in Google Drive.</p>
+
+  <p>See the <a href="privacy.html">privacy policy</a> for details.</p>
+
+  <footer>
+    HomeBoard is not affiliated with Google. ·
+    <a href="privacy.html">Privacy policy</a> ·
+    <a href="https://github.com/eloiamb/homeboard-app">Source of this page</a>
+  </footer>
+</main>
+</body>
+</html>
