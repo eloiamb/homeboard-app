@@ -21,30 +21,50 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">HomeBoard · Last updated November 20, 2026</p>
+  <p class="updated">HomeBoard · Last updated December 12, 2026</p>
 
   <p>HomeBoard is a private photo-frame app run by a single household on its own Raspberry Pi. It
   is not offered to the public. This policy explains what it does with Google user data.</p>
 
   <h2>Data HomeBoard accesses</h2>
+  <p>All of this is with the owner's permission, using the owner's own accounts.</p>
   <ul>
-    <li><strong>Google Drive (read-only).</strong> With the owner's permission, HomeBoard reads the
-    image files in one Drive folder that the owner chooses.</li>
+    <li><strong>Google Drive.</strong> HomeBoard reads the image files in one Drive folder that the
+    owner chooses. If the owner turns on clean-up, it also moves photos in that folder that score
+    poorly (such as screenshots and blurry shots) to the Drive trash, where Google keeps them for 30
+    days. Clean-up needs Google's permission to see, edit and delete Drive files. HomeBoard uses it
+    only on that folder.</li>
+    <li><strong>Google Calendar.</strong> HomeBoard reads the names and colours of the owner's
+    calendars and the events in the ones it shows. It adds or deletes an event only when someone in
+    the household does so on the touch screen.</li>
+    <li><strong>Gmail (optional).</strong> The owner can have recipes emailed to a special address of a
+    Gmail account they choose. HomeBoard opens only messages sent to that address, saves the recipe,
+    and adds a "HomeBoard" label to the message. It never deletes or sends email.</li>
+    <li><strong>Nest cameras (optional).</strong> HomeBoard can show the household's cameras live when
+    someone taps one. It keeps one still picture per camera, from the last time it was watched, and
+    records no video.</li>
   </ul>
-  <p>HomeBoard does not read email, contacts, or any other Google data, and it never creates,
-  modifies, deletes or shares files in Google Drive.</p>
 
   <h2>How the data is used</h2>
-  <p>Photos are copied to the owner's own device, resized, and shown in a slideshow on the owner's
-  screen. That is their only use.</p>
+  <p>Only to show photos, events, recipes and cameras on the household's own screens, and to choose
+  which photos are shown.</p>
 
-  <h2>Storage and sharing</h2>
+  <h2>Storage</h2>
+  <p>Copied photos, recipes, camera stills and the sign-in details are stored only on the owner's own
+  devices. The screens are available to devices on the household's home network.</p>
+
+  <h2>Services that receive data</h2>
   <ul>
-    <li>Photos and the Google sign-in token are stored only on the owner's own devices.</li>
-    <li>No data is sent to the developer or to any third party, and nothing is sold.</li>
-    <li>HomeBoard has no analytics, advertising or tracking.</li>
-    <li>Google user data is not used to train any AI or machine-learning model.</li>
+    <li><strong>Anthropic (Claude, an AI service).</strong> If automatic photo picking is on, a small
+    copy of each photo and its file name are sent to Anthropic to be scored and described. Recipe
+    pictures and recipe emails are sent to be turned into text. Anthropic handles them under its
+    <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a>, which
+    don't allow it to train models on them. Calendar events and camera pictures are not sent.</li>
+    <li><strong>OpenStreetMap.</strong> To caption a photo with a place name, the location saved in the
+    photo is rounded to about 1 km and looked up. The photo itself is not sent.</li>
   </ul>
+  <p>Nothing is sold or used for advertising, and HomeBoard has no analytics or tracking. HomeBoard does
+  not use Google user data to train any AI or machine-learning model.</p>
 
   <h2>Limited Use</h2>
   <p>HomeBoard's use and transfer of information received from Google APIs adheres to the
@@ -54,7 +74,7 @@
   <h2>Removing access and data</h2>
   <p>Access can be revoked at any time at
   <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-  Deleting HomeBoard's files from the device removes all copied photos.</p>
+  Deleting HomeBoard's files from the device removes everything it has stored.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy can be raised on

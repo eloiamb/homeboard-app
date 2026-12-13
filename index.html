@@ -14,6 +14,7 @@
   h1 { font-size: 2.2rem; margin: 0 0 .25rem; letter-spacing: -.02em; }
   .lede { color: var(--muted); font-size: 1.15rem; margin: 0 0 2rem; }
   h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  ul { padding-left: 1.2rem; }
   a { color: var(--accent); }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 </style>
@@ -27,10 +28,17 @@
   time, the weather, a four-week calendar and a task list on top.</p>
 
   <h2>How it uses Google</h2>
-  <p>HomeBoard is a private, single-household app. Its owner signs in once with their own Google
-  account and grants <strong>read-only</strong> access to Google Drive. HomeBoard then copies the
-  photos from one Drive folder the owner chooses onto their own device to show in the slideshow.
-  It never modifies, deletes or shares anything in Google Drive.</p>
+  <p>HomeBoard is a private, single-household app. Its owner signs in with their own Google account
+  and gives it access to:</p>
+  <ul>
+    <li><strong>Google Drive</strong>, to copy the photos from one folder the owner chooses onto their
+    own device for the slideshow. If the owner turns on clean-up, it also moves unsuitable photos
+    in that folder to the Drive trash.</li>
+    <li><strong>Google Calendar</strong>, to show the household's events, and to add or delete an
+    event when someone does so on the touch screen.</li>
+  </ul>
+  <p>If the owner turns on automatic photo picking, small copies of the photos are sent to Anthropic's
+  Claude, an AI service, to choose which ones suit the slideshow.</p>
 
   <p>See the <a href="privacy.html">privacy policy</a> for details.</p>
 
